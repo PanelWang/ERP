@@ -1,0 +1,40 @@
+{
+  "name": "industrial-erp-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@iconify-icons/mdi": "^2.0.0",
+    "@iconify-icons/simple-icons": "^2.0.14",
+    "@iconify/vue": "^5.0.6",
+    "axios": "1.22.0",
+    "mockjs": "^1.1.0",
+    "naive-ui": "2.44.1",
+    "pinia": "^4.1.0",
+    "vue": "~3.5.47",
+    "vue-i18n": "^11.5.2",
+    "vue-router": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/mockjs": "^1.0.10",
+    "@types/node": "^22.0.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "happy-dom": "^21.0.4",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.0.0"
+  }
+}

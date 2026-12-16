@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@custom-variant teal (&:where([data-theme="teal"], [data-theme="teal"] *));
+@custom-variant graphite (&:where([data-theme="graphite"], [data-theme="graphite"] *));
+
+@theme {
+  --font-sans: Inter, "Segoe UI", "Microsoft YaHei", sans-serif;
+  --color-page: #f3f6fb;
+  --color-surface: #fff;
+  --color-foreground: #17243b;
+  --color-muted: #78869a;
+  --color-line: #e6ecf4;
+  --color-brand: #175cd3;
+  --color-brand-soft: #eaf1ff;
+  --color-sidebar: #122443;
+}
